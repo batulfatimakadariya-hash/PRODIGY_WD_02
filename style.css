@@ -1,0 +1,137 @@
+/* Reset Default Styles */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body{
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+/* Main Container */
+.container{
+  background: white;
+
+  padding: 40px;
+
+  width: 400px;
+
+  border-radius: 15px;
+
+  text-align: center;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Heading */
+h1{
+  margin-bottom: 20px;
+
+  color: #333;
+}
+
+/* Stopwatch Display */
+#display{
+  font-size: 50px;
+
+  font-weight: bold;
+
+  margin-bottom: 30px;
+
+  color: #222;
+}
+
+/* Buttons Container */
+.buttons{
+  display: flex;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+button{
+  padding: 10px 20px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+button:hover{
+  transform: scale(1.05);
+}
+
+/* Individual Button Colors */
+#startBtn{
+  background: #4caf50;
+  color: white;
+}
+
+#pauseBtn{
+  background: #ff9800;
+  color: white;
+}
+
+#resetBtn{
+  background: #f44336;
+  color: white;
+}
+
+#lapBtn{
+  background: #2196f3;
+  color: white;
+}
+
+/* Lap Section */
+.laps{
+  text-align: left;
+}
+
+/* Lap Heading */
+.laps h2{
+  margin-bottom: 10px;
+
+  color: #333;
+}
+
+/* Lap List */
+#lapList{
+  list-style: none;
+
+  max-height: 200px;
+
+  overflow-y: auto;
+}
+
+/* Lap Items */
+#lapList li{
+  background: #f4f4f4;
+
+  padding: 10px;
+
+  margin-bottom: 8px;
+
+  border-radius: 5px;
+}
